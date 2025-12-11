@@ -1,0 +1,30 @@
+# Ignore virtual environments
+venv/
+myenv/
+env/
+.venv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore node modules (if accidentally copied)
+node_modules/
+
+# Ignore frontend
+../frontend/
+frontend/
+
+# Ignore any zip, archive, logs
+*.zip
+*.tar
+*.gz
+*.log
+
+# Ignore local environment files
+.env
+.DS_Store
+
+# Ignore git
+.git/
+.gitignore

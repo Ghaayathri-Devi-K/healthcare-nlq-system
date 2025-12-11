@@ -346,9 +346,9 @@ This project was developed as part of **CS 51550 - Database Systems** at Purdue 
 
 ## 👥 Authors & Credits
 
-| Name | Role | LinkedIn | Email |Portfolio|
-|------|------|-----------|-------|-------|
-| **Ghaayathri Devi Kannan** | Project Engineer | [LinkedIn](https://www.linkedin.com/in/ghaayathri-devi-k-21089b231/) | kgd.careers@gmail.com | [Portfolio](https://portfolio-9a63a.web.app/)
+| Name | LinkedIn | Email |Portfolio|
+|------|-----------|-------|-------|
+| **Ghaayathri Devi Kannan** | [LinkedIn](https://www.linkedin.com/in/ghaayathri-devi-k-21089b231/) | kgd.careers@gmail.com | [Portfolio](https://portfolio-9a63a.web.app/)
 
 ---
 
